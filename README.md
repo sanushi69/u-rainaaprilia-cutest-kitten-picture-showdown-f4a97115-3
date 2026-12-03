@@ -1,5 +1,11 @@
 # First Firefly — Cutest Kitten Picture Showdown, Entry 3
 
+[![make.fun](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+[![rank](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/sanushi69/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115-3/rank.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+[![reward](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/sanushi69/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115-3/reward.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+
+Entry for the [Cutest Kitten Picture Showdown](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115) bounty on [make.fun](https://make.fun).
+
 A tiny ginger kitten sits in a dusk garden and reaches one paw toward a
 single glowing firefly, its huge amber eyes reflecting the light.
 
